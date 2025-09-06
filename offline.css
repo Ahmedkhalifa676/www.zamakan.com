@@ -1,0 +1,119 @@
+body {
+    font-family: "Alexandria", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  /* الهيدر */
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #fff;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .logo {
+    width: clamp(80px, 15vw, 150px);
+  }
+  .video-wrapper {
+    width: 90%;
+    max-width: 800px;
+    position: relative;
+    padding-top: 56.25%; /* نسبة 16:9 */
+  }
+
+  .video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+
+  .button-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+  
+  .sss {
+    display: inline-block;
+    text-align: center;
+    padding: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #B22222;
+    color: white;
+    text-decoration: none;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .sss:hover {
+    background-color: #8b1a1a;
+    transform: scale(1.03);
+  }
+  /* الفوتر */
+.links {
+  background-color: #B22222;
+  padding: 40px ;
+  text-align: center;
+  color: white;
+}
+
+.kkk {
+  font-size: clamp(18px, 3vw, 24px);
+  margin-bottom: 10px;
+}
+
+.lplp {
+  color: white;
+  display: inline-block;
+  margin: 10px 0;
+  direction: rtl;
+  font-size: 14px;
+  text-align: center;
+}
+
+.face {
+  font-size: 30px;
+  margin: 0 10px;
+  display: inline-block;
+  color: white;
+  transition: transform 0.3s ease;
+}
+
+.face:hover {
+  transform: scale(1.2);
+}
+
+/* فاصل بين الأقسام */
+.section {
+  margin-top: 60px;
+  margin-bottom: 60px;
+}
+  @media (min-width: 700px) {
+    .button-container {
+      flex-direction: row;
+      justify-content: center;
+    }
+  
+    .sss {
+      width: 45%;
+      max-width: none;
+    }
+  }
